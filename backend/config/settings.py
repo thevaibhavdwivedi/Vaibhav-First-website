@@ -41,11 +41,11 @@ if DATABASE_ENGINE == 'mysql':
     # mysqlclient is required when using MySQL; configure credentials via environment variables.
     DATABASES = {'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': os.getenv('MYSQL_DATABASE', 'daily_basket'),
-        'USER': os.getenv('MYSQL_USER', 'root'),
-        'PASSWORD': os.getenv('MYSQL_PASSWORD', ''),
-        'HOST': os.getenv('MYSQL_HOST', '127.0.0.1'),
-        'PORT': os.getenv('MYSQL_PORT', '3306'),
+        'NAME': os.getenv('MYSQL_DATABASE') or os.getenv('TIDB_DATABASE', 'daily_basket'),
+        'USER': os.getenv('MYSQL_USER') or os.getenv('TIDB_USER', 'root'),
+        'PASSWORD': os.getenv('MYSQL_PASSWORD') or os.getenv('TIDB_PASSWORD', ''),
+        'HOST': os.getenv('MYSQL_HOST') or os.getenv('TIDB_HOST', '127.0.0.1'),
+        'PORT': os.getenv('MYSQL_PORT') or os.getenv('TIDB_PORT', '3306'),
         'OPTIONS': {'charset': 'utf8mb4'},
     }}
 else:

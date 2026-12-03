@@ -14,5 +14,6 @@ dist/
 # Editors and OS
 .vscode/
 .idea/
+.vercel/
 .DS_Store
 Thumbs.db
