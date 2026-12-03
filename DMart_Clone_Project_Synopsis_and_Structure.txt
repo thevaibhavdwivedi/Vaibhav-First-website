@@ -1,0 +1,546 @@
+DMART CLONE – ONLINE GROCERY SHOPPING AND MANAGEMENT SYSTEM PROJECT
+SYNOPSIS AND COMPLETE PROJECT STRUCTURE
+================================================================
+
+1. PROJECT OVERVIEW
+
+Project Title: DMart Clone – Online Grocery Shopping and Management
+System
+
+Project Type: Full-Stack E-commerce Web Application
+
+Domain: Online Grocery Shopping / E-commerce
+
+Proposed Technology Stack: - Frontend: React.js, HTML5, CSS3,
+JavaScript - Backend: Python Django and Django REST Framework -
+Database: MySQL - API Communication: REST API - Version Control: Git and
+GitHub - Development Tools: Visual Studio Code, MySQL Workbench -
+Payment: Simulated payment initially; real gateway can be added later
+
+Project Description: The DMart Clone is a web-based online grocery
+shopping application inspired by the shopping experience offered by
+DMart Ready. It will allow customers to create accounts, browse grocery
+and household products, search and filter products, view product
+details, add products to a shopping cart, apply coupons, select delivery
+addresses, place orders and view order status.
+
+The application will also provide an administrator dashboard.
+Administrators will be able to manage products, categories, prices,
+stock, offers, customers and orders. The application will use React.js
+for the user interface, Django for backend logic and APIs, and MySQL for
+storing application data.
+
+This is an educational project. It will use its own project name, logo,
+design and sample data rather than copying DMart’s proprietary code,
+branding or website assets.
+
+2. ABSTRACT
+
+The DMart Clone – Online Grocery Shopping and Management System is
+designed to provide customers with a convenient platform for purchasing
+groceries and household essentials online. Traditional shopping can
+require customers to visit physical stores, search for products and wait
+in billing queues. This application aims to make the shopping process
+more convenient through an online platform.
+
+Customers will be able to register and log in, browse products by
+category, search for items, view prices and descriptions, add products
+to their cart, update quantities and place orders. The system will
+calculate item totals, discounts and the final bill. Customers will also
+be able to manage delivery addresses and view their order history and
+order status.
+
+An administrator will manage the application through a secure dashboard.
+The administrator can add, update and remove products, manage
+categories, update inventory, manage offers and process customer orders.
+The system will maintain information about users, products, carts,
+orders, payments and delivery details in a MySQL database.
+
+The proposed application will be developed using React.js, Python
+Django, Django REST Framework and MySQL. The project aims to demonstrate
+the practical implementation of frontend development, backend
+programming, database management, authentication, REST APIs and
+e-commerce workflows.
+
+3. PROBLEM STATEMENT
+
+Customers often need to visit physical stores to purchase daily-use
+products. This can take time and make it difficult to compare products,
+check availability or manage shopping lists. Small or educational
+e-commerce implementations may also lack an integrated system for
+managing products, inventory, customers and orders.
+
+The proposed system provides a centralized online grocery shopping
+platform where customers can browse and order products while
+administrators manage the store’s products and operations.
+
+4. OBJECTIVES
+
+1.  Develop a user-friendly online grocery shopping website.
+
+2.  Provide customer registration, login and profile management.
+
+3.  Display products in organized categories.
+
+4.  Implement product search, filtering and sorting.
+
+5.  Allow customers to add, remove and update cart items.
+
+6.  Calculate product totals, discounts and final bills.
+
+7.  Provide checkout and order placement functionality.
+
+8.  Maintain customer order history and order status.
+
+9.  Provide an admin dashboard for product and order management.
+
+10. Maintain inventory and stock availability.
+
+11. Store application records in a relational MySQL database.
+
+12. Build a responsive interface for desktop, tablet and mobile devices.
+
+13. SCOPE OF THE PROJECT
+
+    Customer Features:
+
+-   Register and log in.
+-   View the homepage and product categories.
+-   Search products by name.
+-   Filter products by category and price.
+-   Sort products by price or name.
+-   View product images, descriptions and prices.
+-   Add products to the shopping cart.
+-   Change product quantities or remove items.
+-   Apply valid coupon codes.
+-   Manage delivery addresses.
+-   Select a delivery option or available time slot.
+-   Place an order.
+-   Select a simulated payment method.
+-   View order confirmation and order history.
+-   View order status.
+-   Cancel an order when cancellation is allowed.
+-   Reorder products from a previous order.
+
+Administrator Features: - Secure administrator login. - View dashboard
+statistics. - Add, edit and delete products. - Manage product
+categories. - Update prices and stock quantities. - Activate or
+deactivate products. - Create and manage coupons and offers. - View
+customer accounts. - View customer orders. - Update order processing
+status. - View basic sales and order reports.
+
+Delivery Features (optional extension): - View assigned deliveries. -
+Update delivery status. - Mark an order as delivered. - Support
+simulated pickup-point selection.
+
+6. MAJOR PROJECT MODULES
+
+MODULE 1 – HOMEPAGE - Navigation bar and project logo. - Product search
+bar. - Product category navigation. - Promotional banners. - Featured
+and best-selling products. - Special offers. - Footer with contact and
+information links.
+
+MODULE 2 – USER AUTHENTICATION AND PROFILE - Customer registration. -
+Customer login and logout. - Secure password handling. - Profile viewing
+and editing. - Delivery address management. - Role-based access for
+customers and administrators.
+
+MODULE 3 – PRODUCT AND CATEGORY MANAGEMENT - Product listing. - Product
+details. - Product images and descriptions. - Category-wise browsing. -
+Search, filter and sort. - Product availability and stock display.
+
+MODULE 4 – SHOPPING CART - Add products to cart. - Remove products from
+cart. - Increase or decrease quantities. - Check available stock. -
+Calculate item subtotal and cart total. - Apply coupon discounts where
+valid.
+
+MODULE 5 – CHECKOUT AND PAYMENT - Select delivery address. - Select
+delivery option and time slot, if available. - Review order summary. -
+Calculate discounts, delivery charges and final amount. - Simulated
+cash-on-delivery and online payment result. - Generate order
+confirmation.
+
+MODULE 6 – ORDER MANAGEMENT - Create customer orders. - Store order
+items and prices. - View order history. - Display order status. -
+Support eligible order cancellation. - Support reorder functionality.
+
+MODULE 7 – ADMIN DASHBOARD - Dashboard overview. - Product and category
+management. - Inventory management. - Customer management. - Coupon and
+offer management. - Order processing. - Basic sales and order reports.
+
+MODULE 8 – DELIVERY MANAGEMENT (OPTIONAL) - Delivery or pickup option. -
+Delivery time-slot management. - Delivery status updates. - Simulated
+pickup-point management.
+
+7. PROPOSED WEBSITE PAGES
+
+PUBLIC / CUSTOMER PAGES 1. Home Page 2. Register Page 3. Login Page 4.
+All Products Page 5. Product Category Page 6. Product Details Page 7.
+Shopping Cart Page 8. Checkout Page 9. Payment Result Page 10. Order
+Confirmation Page 11. My Orders Page 12. Order Details / Tracking Page
+13. My Profile Page 14. Manage Addresses Page 15. Saved Shopping List
+Page (optional)
+
+ADMIN PAGES 1. Admin Login Page 2. Admin Dashboard 3. Manage Products
+Page 4. Add / Edit Product Page 5. Manage Categories Page 6. Manage
+Orders Page 7. Order Details Page 8. Manage Customers Page 9. Manage
+Coupons Page 10. Inventory Page 11. Reports Page
+
+8. DATABASE DESIGN
+
+Proposed database name: dmart_clone_db
+
+The following tables are recommended. Exact columns, data types,
+constraints and indexes will be finalized during database
+implementation.
+
+1.  USERS
+    -   user_id (Primary Key)
+    -   full_name
+    -   email
+    -   password_hash
+    -   phone
+    -   role
+    -   is_active
+    -   created_at
+2.  ADDRESSES
+    -   address_id (Primary Key)
+    -   user_id (Foreign Key)
+    -   recipient_name
+    -   phone
+    -   address_line
+    -   city
+    -   state
+    -   pincode
+    -   address_type
+3.  CATEGORIES
+    -   category_id (Primary Key)
+    -   category_name
+    -   description
+    -   image
+    -   is_active
+4.  PRODUCTS
+    -   product_id (Primary Key)
+    -   category_id (Foreign Key)
+    -   product_name
+    -   description
+    -   image
+    -   price
+    -   discount_price
+    -   stock_quantity
+    -   unit
+    -   is_active
+    -   created_at
+5.  CARTS
+    -   cart_id (Primary Key)
+    -   user_id (Foreign Key)
+    -   created_at
+    -   updated_at
+6.  CART_ITEMS
+    -   cart_item_id (Primary Key)
+    -   cart_id (Foreign Key)
+    -   product_id (Foreign Key)
+    -   quantity
+7.  COUPONS
+    -   coupon_id (Primary Key)
+    -   coupon_code
+    -   discount_type
+    -   discount_value
+    -   minimum_order_amount
+    -   expiry_date
+    -   usage_limit
+    -   is_active
+8.  ORDERS
+    -   order_id (Primary Key)
+    -   user_id (Foreign Key)
+    -   address_id (Foreign Key)
+    -   coupon_id (Foreign Key, nullable)
+    -   order_date
+    -   subtotal
+    -   discount_amount
+    -   delivery_charge
+    -   total_amount
+    -   payment_status
+    -   order_status
+9.  ORDER_ITEMS
+    -   order_item_id (Primary Key)
+    -   order_id (Foreign Key)
+    -   product_id (Foreign Key)
+    -   product_name_snapshot
+    -   unit_price
+    -   quantity
+    -   line_total
+10. PAYMENTS
+    -   payment_id (Primary Key)
+    -   order_id (Foreign Key)
+    -   payment_method
+    -   transaction_reference
+    -   amount
+    -   payment_status
+    -   payment_date
+11. REVIEWS
+    -   review_id (Primary Key)
+    -   user_id (Foreign Key)
+    -   product_id (Foreign Key)
+    -   rating
+    -   review_text
+    -   created_at
+12. DELIVERIES (OPTIONAL)
+    -   delivery_id (Primary Key)
+    -   order_id (Foreign Key)
+    -   delivery_method
+    -   delivery_status
+    -   scheduled_slot
+    -   delivered_at
+
+Important database rules: - Each user can have multiple addresses. - One
+category can contain multiple products. - A user can have one active
+cart. - A cart can contain multiple cart items. - Each cart item refers
+to a product. - A user can place multiple orders. - Each order can
+contain multiple order items. - Each order item refers to a product. -
+An order can have a payment record. - A product can have multiple
+reviews. - Foreign keys will maintain referential integrity. - Product
+name and unit price should be stored as snapshots in order items so that
+old orders remain accurate if product details change.
+
+9. SYSTEM ARCHITECTURE
+
+The application will use a three-layer architecture.
+
+PRESENTATION LAYER: - React.js - HTML5 - CSS3 - JavaScript
+Responsibilities: - Display pages and components. - Accept user input. -
+Validate basic form fields. - Communicate with backend APIs. - Display
+product, cart and order information.
+
+APPLICATION LAYER: - Python Django - Django REST Framework
+Responsibilities: - Authentication and authorization. - Business
+logic. - Product and category APIs. - Cart calculations. - Coupon
+validation. - Checkout and order processing. - Inventory updates. -
+Admin operations.
+
+DATABASE LAYER: - MySQL Responsibilities: - Store users and addresses. -
+Store products and categories. - Store carts and cart items. - Store
+orders and order items. - Store payment and delivery records. - Maintain
+relationships and data integrity.
+
+Basic request flow: Customer Browser -> React Frontend -> Django REST
+API -> MySQL Database Response flow: MySQL Database -> Django REST API
+-> React Frontend -> Customer Browser
+
+10. COMPLETE PROPOSED PROJECT FOLDER STRUCTURE
+
+dmart-clone/ | |– frontend/ | |– public/ | | |– favicon.ico | | |–
+images/ | | | |– banners/ | | | |– categories/ | | | |– products/ | | |
+|– src/ | | |– assets/ | | | |– images/ | | | |– icons/ | | | | | |–
+components/ | | | |– common/ | | | | |– Navbar.jsx | | | | |– Footer.jsx
+| | | | |– Loader.jsx | | | | |– ProtectedRoute.jsx | | | | | | | |–
+products/ | | | | |– ProductCard.jsx | | | | |– ProductGrid.jsx | | | |
+|– ProductFilter.jsx | | | | |– ProductSearch.jsx | | | | | | | |– cart/
+| | | | |– CartItem.jsx | | | | |– CartSummary.jsx | | | | | | | |–
+admin/ | | | |– AdminSidebar.jsx | | | |– AdminHeader.jsx | | | | | |–
+pages/ | | | |– Home.jsx | | | |– Login.jsx | | | |– Register.jsx | | |
+|– Products.jsx | | | |– ProductDetails.jsx | | | |–
+CategoryProducts.jsx | | | |– Cart.jsx | | | |– Checkout.jsx | | | |–
+PaymentResult.jsx | | | |– MyOrders.jsx | | | |– OrderDetails.jsx | | |
+|– Profile.jsx | | | |– Addresses.jsx | | | | | |– admin/ | | | |–
+Dashboard.jsx | | | |– ManageProducts.jsx | | | |– AddProduct.jsx | | |
+|– ManageCategories.jsx | | | |– ManageOrders.jsx | | | |–
+ManageCustomers.jsx | | | |– ManageCoupons.jsx | | | |– Inventory.jsx |
+| | |– Reports.jsx | | | | | |– services/ | | | |– api.js | | | |–
+authService.js | | | |– productService.js | | | |– cartService.js | | |
+|– orderService.js | | | | | |– context/ | | | |– AuthContext.jsx | | |
+|– CartContext.jsx | | | | | |– hooks/ | | | |– useAuth.js | | | |–
+useCart.js | | | | | |– routes/ | | | |– AppRoutes.jsx | | | | | |–
+styles/ | | | |– global.css | | | |– responsive.css | | | | | |– App.jsx
+| | |– main.jsx | | | |– .env.example | |– package.json | |–
+vite.config.js | |– backend/ | |– config/ | | |– init.py | | |–
+settings.py | | |– urls.py | | |– asgi.py | | |– wsgi.py | | | |– apps/
+| | |– users/ | | | |– models.py | | | |– serializers.py | | | |–
+views.py | | | |– urls.py | | | |– permissions.py | | | |– admin.py | |
+| |– tests.py | | | | | |– catalog/ | | | |– models.py | | | |–
+serializers.py | | | |– views.py | | | |– urls.py | | | |– filters.py |
+| | |– admin.py | | | |– tests.py | | | | | |– cart/ | | | |– models.py
+| | | |– serializers.py | | | |– views.py | | | |– urls.py | | | |–
+services.py | | | |– tests.py | | | | | |– orders/ | | | |– models.py |
+| | |– serializers.py | | | |– views.py | | | |– urls.py | | | |–
+services.py | | | |– tests.py | | | | | |– payments/ | | | |– models.py
+| | | |– serializers.py | | | |– views.py | | | |– urls.py | | | |–
+services.py | | | | | |– offers/ | | | |– models.py | | | |–
+serializers.py | | | |– views.py | | | |– urls.py | | | | | |– delivery/
+| | |– models.py | | |– serializers.py | | |– views.py | | |– urls.py |
+| | |– manage.py | |– requirements.txt | |– .env.example | |– database/
+| |– schema.sql | |– sample_data.sql | |– relationships.md | |– docs/ |
+|– project_synopsis.txt | |– requirements.md | |– database_design.md |
+|– api_documentation.md | |– testing_report.md | |– .gitignore |–
+README.md
+
+Folder structure notes: - frontend contains the React application. -
+backend contains the Django project and individual Django apps. - users
+handles registration, authentication, profiles and addresses. - catalog
+handles products and categories. - cart handles shopping carts and cart
+items. - orders handles checkout, order creation and order history. -
+payments handles payment records and payment status. - offers handles
+coupons and discounts. - delivery handles delivery and pickup
+information. - database contains SQL scripts and database
+documentation. - docs contains project reports and technical
+documentation.
+
+The structure is a proposed organization. Some optional apps and pages
+can be added when those features are implemented. Django migrations
+should be used to manage schema changes.
+
+11. DEVELOPMENT ROADMAP
+
+PHASE 1 – PROJECT SETUP AND FRONTEND DESIGN - Install required tools. -
+Create React frontend. - Create Django backend. - Configure the initial
+project. - Design homepage, navbar and footer. - Create login and
+registration screens. Deliverable: Initial frontend and backend project.
+
+PHASE 2 – DATABASE DEVELOPMENT - Create MySQL database. - Create
+database models and relationships. - Configure Django database
+connection. - Run migrations. - Add sample categories and products.
+Deliverable: Working database structure with sample data.
+
+PHASE 3 – AUTHENTICATION - Implement registration. - Implement login and
+logout. - Add role-based permissions. - Implement profile and address
+management. Deliverable: Working customer and admin authentication.
+
+PHASE 4 – PRODUCT CATALOG AND CART - Build product APIs. - Display
+products in React. - Add search, filters and sorting. - Implement cart
+APIs. - Add quantity and stock validation. - Implement coupon
+calculation. Deliverable: Working product browsing and cart.
+
+PHASE 5 – CHECKOUT AND ORDERS - Build checkout workflow. - Validate
+delivery address. - Calculate final bill. - Implement simulated
+payment. - Create orders and order items. - Implement order history and
+status. Deliverable: Working order placement system.
+
+PHASE 6 – ADMIN DASHBOARD - Build admin dashboard. - Implement product
+and category management. - Implement inventory management. - Implement
+order processing. - Implement coupon management. - Add basic reports.
+Deliverable: Functional admin panel.
+
+PHASE 7 – TESTING AND DEPLOYMENT - Test all user workflows. - Test
+permissions and security. - Test stock and order calculations. - Fix
+errors. - Test responsive design. - Deploy frontend and backend. -
+Prepare final documentation. Deliverable: Final working project.
+
+12. FUNCTIONAL REQUIREMENTS
+
+-   The system must allow customers to register and log in.
+-   Customers must be able to browse and search products.
+-   Customers must be able to manage their shopping cart.
+-   The system must calculate totals and discounts correctly.
+-   Customers must be able to place orders.
+-   The system must store order and payment status.
+-   Administrators must be able to manage products and stock.
+-   Administrators must be able to view and update orders.
+-   Customers must not be allowed to access administrator functions.
+
+13. NON-FUNCTIONAL REQUIREMENTS
+
+-   Security: Passwords must be securely hashed and access must be
+    controlled.
+-   Performance: Pages and APIs should respond efficiently.
+-   Usability: Navigation should be clear and simple.
+-   Responsiveness: The interface should work on mobile, tablet and
+    desktop.
+-   Reliability: Order and inventory updates should be consistent.
+-   Maintainability: Code should be divided into reusable components and
+    modules.
+-   Data integrity: Database constraints and transactions should protect
+    important records.
+
+14. TESTING PLAN
+
+The following areas should be tested: 1. Customer registration with
+valid and invalid information. 2. Login with correct and incorrect
+credentials. 3. Product search and category filtering. 4. Adding and
+removing cart items. 5. Updating cart quantities. 6. Preventing purchase
+beyond available stock. 7. Applying valid, expired and invalid coupons.
+8. Calculating subtotal, discount and final total. 9. Creating an order
+successfully. 10. Preventing unauthorized admin access. 11. Updating
+product stock after order placement. 12. Updating and displaying order
+status. 13. Responsive layout on different screen sizes.
+
+15. SECURITY AND PAYMENT NOTES
+
+-   Use Django’s password hashing and authentication features.
+-   Validate all input on the backend, not only in React.
+-   Use role-based permissions for admin operations.
+-   Keep secret keys and database credentials in environment variables.
+-   Do not store raw card numbers, CVV values or banking credentials.
+-   The initial payment feature will be a simulation and must not claim
+    to process real money.
+-   A real payment gateway can be integrated later using its official
+    test mode and security guidance.
+-   Use HTTPS in production.
+
+16. EXPECTED OUTCOME
+
+The expected outcome is a responsive and functional online grocery
+shopping website. Customers will be able to browse products, search for
+items, add products to their carts, apply coupons, place orders and view
+order status. Administrators will be able to manage products,
+categories, inventory, customers and orders through a dashboard.
+
+The project will demonstrate the integration of frontend development,
+backend programming, REST API development, relational database design,
+authentication, authorization and e-commerce business logic.
+
+17. FUTURE ENHANCEMENTS
+
+1.  Integration of a real payment gateway.
+
+2.  Live delivery tracking using map services.
+
+3.  AI-based product recommendations.
+
+4.  Personalized offers based on shopping history.
+
+5.  Email and SMS order notifications.
+
+6.  Multiple store and warehouse management.
+
+7.  Android and iOS mobile applications.
+
+8.  Advanced sales analytics and reporting.
+
+9.  Loyalty points and membership features.
+
+10. More advanced inventory forecasting.
+
+11. ESTIMATED TIMELINE
+
+    Phase 1 – Project setup and frontend design: 4 days Phase 2 –
+    Database development: 3 days Phase 3 – Authentication: 3 days Phase
+    4 – Product catalog and cart: 5 days Phase 5 – Checkout and orders:
+    4 days Phase 6 – Admin dashboard: 4 days Phase 7 – Testing and
+    deployment: 3 days
+
+Estimated total: 26 days
+
+The timeline is an estimate and may change according to implementation
+complexity and available development time.
+
+19. CONCLUSION
+
+The DMart Clone – Online Grocery Shopping and Management System is a
+practical full-stack web development project that demonstrates how an
+online supermarket platform can be designed and implemented. It combines
+a customer shopping interface with an administrative management system
+and a relational database.
+
+By using React.js, Django, Django REST Framework and MySQL, the project
+will demonstrate important software development concepts such as
+component-based frontend design, backend APIs, authentication, database
+relationships, CRUD operations, inventory management and order
+processing.
+
+The final application will be an educational implementation inspired by
+online grocery shopping services. It will use original project branding
+and will not be affiliated with or endorsed by DMart.
+
+================================================================ END OF
+PROJECT SYNOPSIS AND STRUCTURE
+================================================================
