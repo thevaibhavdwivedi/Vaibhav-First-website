@@ -2,9 +2,11 @@ import os
 from pathlib import Path
 
 from dotenv import load_dotenv
+import pymysql
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / '.env')
+pymysql.install_as_MySQLdb()
 SECRET_KEY = os.getenv('DJANGO_SECRET_KEY', 'dev-only-change-me-before-deploying')
 DEBUG = os.getenv('DJANGO_DEBUG', 'true').lower() == 'true'
 ALLOWED_HOSTS = os.getenv('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1').split(',')
